@@ -1,10 +1,10 @@
 [Setup]
-AppName=Living Desktop Companion
+AppName=Pawxel
 AppVersion=1.0.0
-DefaultDirName={autopf}\LivingDesktopCompanion
-DefaultGroupName=Living Desktop Companion
+DefaultDirName={autopf}\Pawxel
+DefaultGroupName=Pawxel
 OutputDir=output
-OutputBaseFilename=LivingDesktopCompanion_Setup_v1.0.0
+OutputBaseFilename=Pawxel_Setup_v1.0.0
 Compression=lzma2/ultra64
 SolidCompression=yes
 PrivilegesRequired=lowest
@@ -15,14 +15,14 @@ Name: "desktopicon"; Description: "Buat shortcut di Desktop"; GroupDescription: 
 Name: "autostart"; Description: "Jalankan otomatis saat Windows menyala"; GroupDescription: "Startup:"
 
 [Files]
-Source: "..\target\release\living_desktop_companion.exe"; DestDir: "{app}"; Flags: ignoreversion
+Source: "..\target\release\pawxel.exe"; DestDir: "{app}"; Flags: ignoreversion
 
 [Icons]
-Name: "{group}\Living Desktop Companion"; Filename: "{app}\living_desktop_companion.exe"
-Name: "{autodesktop}\Living Desktop Companion"; Filename: "{app}\living_desktop_companion.exe"; Tasks: desktopicon
+Name: "{group}\Pawxel"; Filename: "{app}\pawxel.exe"
+Name: "{autodesktop}\Pawxel"; Filename: "{app}\pawxel.exe"; Tasks: desktopicon
 
 [Registry]
-Root: HKCU; Subkey: "Software\Microsoft\Windows\CurrentVersion\Run"; ValueType: string; ValueName: "LivingDesktopCompanion"; ValueData: """{app}\living_desktop_companion.exe"""; Flags: uninsdeletevalue; Tasks: autostart
+Root: HKCU; Subkey: "Software\Microsoft\Windows\CurrentVersion\Run"; ValueType: string; ValueName: "Pawxel"; ValueData: """{app}\pawxel.exe"""; Flags: uninsdeletevalue; Tasks: autostart
 
 [Run]
-Filename: "{app}\living_desktop_companion.exe"; Description: "Jalankan Living Desktop Companion sekarang"; Flags: nowait postinstall skipifsilent
+Filename: "{app}\pawxel.exe"; Description: "Jalankan Pawxel sekarang"; Flags: nowait postinstall skipifsilent

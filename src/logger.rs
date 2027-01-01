@@ -7,7 +7,14 @@ pub fn app_data_dir() -> PathBuf {
     let base = std::env::var_os("LOCALAPPDATA")
         .map(PathBuf::from)
         .unwrap_or_else(|| PathBuf::from("."));
-    base.join("LivingDesktopCompanion")
+    let app_dir = base.join("Pawxel");
+    let legacy_app_dir = base.join("LivingDesktopCompanion");
+
+    if !app_dir.exists() && legacy_app_dir.exists() {
+        legacy_app_dir
+    } else {
+        app_dir
+    }
 }
 
 pub fn log_error(context: &str, message: &str) {

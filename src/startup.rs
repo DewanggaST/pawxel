@@ -6,7 +6,7 @@ use windows::Win32::System::Registry::{
 };
 
 const RUN_SUBKEY: windows::core::PCWSTR = w!("Software\\Microsoft\\Windows\\CurrentVersion\\Run");
-const APP_VALUE_NAME: windows::core::PCWSTR = w!("LivingDesktopCompanion");
+const APP_VALUE_NAME: windows::core::PCWSTR = w!("Pawxel");
 
 pub fn set_start_with_windows(enabled: bool) {
     unsafe {

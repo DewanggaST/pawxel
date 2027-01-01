@@ -221,7 +221,7 @@ impl AppState {
         unsafe {
             let hmodule = GetModuleHandleW(None).map_err(|e| e.to_string())?;
             let hinstance = HINSTANCE(hmodule.0);
-            let class_name = w!("LivingDesktopCompanionWindowClass");
+            let class_name = w!("PawxelWindowClass");
 
             let wc = WNDCLASSEXW {
                 cbSize: size_of::<WNDCLASSEXW>() as u32,
@@ -254,7 +254,7 @@ impl AppState {
             let hwnd = CreateWindowExW(
                 ex_style,
                 class_name,
-                w!("Living Desktop Companion"),
+                w!("Pawxel"),
                 WS_POPUP,
                 config.pos_x,
                 config.pos_y,
@@ -308,7 +308,7 @@ impl AppState {
                 hIcon: LoadIconW(None, IDI_APPLICATION).unwrap_or_default(),
                 ..Default::default()
             };
-            let tip = "Living Desktop Companion (Klik Kanan untuk Pengaturan)";
+            let tip = "Pawxel (Klik Kanan untuk Pengaturan)";
             for (i, unit) in tip.encode_utf16().take(127).enumerate() {
                 nid.szTip[i] = unit;
             }
@@ -790,7 +790,7 @@ impl AppState {
             MessageBoxW(
                 HWND(null_mut()),
                 PCWSTR(wide_text.as_ptr()),
-                w!("Living Desktop Companion — Diagnostik Performa"),
+                w!("Pawxel — Diagnostik Performa"),
                 MB_OK | MB_ICONINFORMATION,
             );
         }

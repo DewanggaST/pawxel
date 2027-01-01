@@ -27,12 +27,12 @@ fn main() {
         let _ = SetProcessDpiAwarenessContext(DPI_AWARENESS_CONTEXT_PER_MONITOR_AWARE_V2);
 
         // 2. Proteksi Single Instance
-        let _mutex = CreateMutexW(None, true, w!("Global\\LivingDesktopCompanion_Rust_Mutex"));
+        let _mutex = CreateMutexW(None, true, w!("Global\\Pawxel_Rust_Mutex"));
         if GetLastError() == ERROR_ALREADY_EXISTS {
             MessageBoxW(
                 None,
-                w!("Living Desktop Companion sudah berjalan di System Tray."),
-                w!("Living Desktop Companion"),
+                w!("Pawxel sudah berjalan di System Tray."),
+                w!("Pawxel"),
                 MB_OK | MB_ICONINFORMATION,
             );
             return;

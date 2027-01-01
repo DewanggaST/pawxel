@@ -1,16 +1,16 @@
 <div align="center">
 
-# 🐾 Living Desktop Companion
+# 🐾 Pawxel
 
 ### Teman kecil yang ikut bergerak setiap kali kamu beraktivitas di PC!
 
-Karakter animasi mungil dan transparan untuk desktop Windows. Dia bereaksi saat kamu mengetik atau menggerakkan mouse—pas buat nemenin kerja, belajar, atau streaming. ✨
+Teman desktop mungil yang bereaksi saat kamu mengetik atau menggerakkan mouse—pas buat nemenin kerja, belajar, atau streaming. ✨
 
 <p>
-  <a href="https://github.com/DewanggaST/living-desktop-companion/raw/refs/heads/master/installer/output/LivingDesktopCompanion_Setup_v1.0.0.exe">
+  <a href="https://github.com/DewanggaST/pawxel/raw/refs/heads/master/installer/output/Pawxel_Setup_v1.0.0.exe">
     <img alt="Download installer untuk Windows" src="https://img.shields.io/badge/⬇_Download-Windows_Installer-7c5cff?style=for-the-badge">
   </a>
-  <a href="https://github.com/DewanggaST/living-desktop-companion">
+  <a href="https://github.com/DewanggaST/pawxel">
     <img alt="Lihat source code di GitHub" src="https://img.shields.io/badge/Lihat-Source_Code-24292f?style=for-the-badge&logo=github">
   </a>
 </p>
@@ -37,7 +37,7 @@ Karakter animasi mungil dan transparan untuk desktop Windows. Dia bereaksi saat 
 ## 🚀 Download dan instal
 
 1. Klik tombol **Download Windows Installer** di atas.
-2. Setelah selesai diunduh, buka `LivingDesktopCompanion_Setup_v1.0.0.exe`.
+2. Setelah selesai diunduh, buka `Pawxel_Setup_v1.0.0.exe`.
 3. Ikuti langkah instalasi. Kamu bisa memilih membuat shortcut Desktop atau menjalankan aplikasi otomatis saat Windows mulai.
 4. Temukan ikon aplikasi di **system tray**. Klik kanan ikon itu untuk mengatur karakter atau keluar dari aplikasi.
 
@@ -54,8 +54,8 @@ Installer tersedia langsung dari tombol download di atas. Source code dan file p
 Perlu Windows dan [Rust](https://www.rust-lang.org/tools/install).
 
 ```powershell
-git clone https://github.com/DewanggaST/living-desktop-companion.git
-cd living-desktop-companion
+git clone https://github.com/DewanggaST/pawxel.git
+cd pawxel
 cargo run --release
 ```
 
@@ -67,7 +67,7 @@ cargo build --release
 
 ## 💬 Bantuan dan kontribusi
 
-Menemukan bug atau punya ide fitur? [Buat issue di GitHub](https://github.com/DewanggaST/living-desktop-companion/issues). Pull request juga disambut!
+Menemukan bug atau punya ide fitur? [Buat issue di GitHub](https://github.com/DewanggaST/pawxel/issues). Pull request juga disambut!
 
 <div align="center">
 
