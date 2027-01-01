@@ -7,10 +7,10 @@
 Teman desktop mungil yang bereaksi saat kamu mengetik atau menggerakkan mouse—pas buat nemenin kerja, belajar, atau streaming. ✨
 
 <p>
-  <a href="https://github.com/DewanggaST/pawxel/raw/refs/heads/master/installer/output/Pawxel_Setup_v1.0.0.exe">
+  <a href="https://github.com/DewanggaST/living-desktop-companion/raw/refs/heads/master/installer/output/Pawxel_Setup_v1.0.0.exe">
     <img alt="Download installer untuk Windows" src="https://img.shields.io/badge/⬇_Download-Windows_Installer-7c5cff?style=for-the-badge">
   </a>
-  <a href="https://github.com/DewanggaST/pawxel">
+  <a href="https://github.com/DewanggaST/living-desktop-companion">
     <img alt="Lihat source code di GitHub" src="https://img.shields.io/badge/Lihat-Source_Code-24292f?style=for-the-badge&logo=github">
   </a>
 </p>
@@ -54,7 +54,7 @@ Installer tersedia langsung dari tombol download di atas. Source code dan file p
 Perlu Windows dan [Rust](https://www.rust-lang.org/tools/install).
 
 ```powershell
-git clone https://github.com/DewanggaST/pawxel.git
+git clone https://github.com/DewanggaST/living-desktop-companion.git pawxel
 cd pawxel
 cargo run --release
 ```
@@ -67,7 +67,7 @@ cargo build --release
 
 ## 💬 Bantuan dan kontribusi
 
-Menemukan bug atau punya ide fitur? [Buat issue di GitHub](https://github.com/DewanggaST/pawxel/issues). Pull request juga disambut!
+Menemukan bug atau punya ide fitur? [Buat issue di GitHub](https://github.com/DewanggaST/living-desktop-companion/issues). Pull request juga disambut!
 
 <div align="center">
 
