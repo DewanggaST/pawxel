@@ -4,7 +4,7 @@
 
 ### Teman kecil yang ikut bergerak setiap kali kamu beraktivitas di PC!
 
-Teman desktop mungil yang bereaksi saat kamu mengetik atau menggerakkan mouse—pas buat nemenin kerja, belajar, atau streaming. ✨
+Teman desktop mungil yang bereaksi saat kamu mengetik atau menggerakkan mouse pas buat nemenin kerja, belajar, atau streaming. ✨
 
 <p>
   <a href="https://github.com/DewanggaST/pawxel/raw/refs/heads/master/installer/output/Pawxel_Setup_v1.0.0.exe">
